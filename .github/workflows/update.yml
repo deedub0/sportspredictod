@@ -1,0 +1,38 @@
+name: Update Court Forecast
+on:
+  schedule:
+    - cron: '0 15 * * *'    # late morning Eastern
+    - cron: '30 21 * * *'   # late afternoon Eastern, fresher injuries
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: update
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas pyarrow scipy requests
+      - run: python build.py
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      - name: Save today's lines
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add lines.json
+          git diff --cached --quiet || (git commit -m "Update lines" && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
