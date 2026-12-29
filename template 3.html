@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0e1f"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="Court Forecast"><link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFeUlEQVR4Xu2dQW7bMBBFnaK7bIIeIhfLuXrFIEfoQoBhSKIqSjPDP8P3loUtcEaPnxTt1G/vH58PgD1+0RZogRyAHNAPyQEkB/RDcgDJAf2QHEByQD8kB5Ac0A/JASQH9ENyAMkB/ZAcQHJAPyQHkBzQD8kBJAf0Q3IAyQH9kBzQ5Pecvfn++lkV/ufvx+pfVq/ZvqA8s8ixtaGXCV2pLMd9IQ54vXjVUKkmh6sQLaqKUkeOIVpsWYZRI0vSyyHiRGszm9qSxHJoarFrSVJFUsqRQotXkq41yeRIp0VqRTKdkKY240miKnIkR6KGniHLKpMgOYqZkShCpJOjqhYrP2SfZXSTo7wZ+hEiKsc8Zixo1iu3rGi2KQDBXapWckxrhuYSIyQHZqgtMSpyYMb2LHU4KnKAICpyyD7rD0GkGypylPmCzH1EzHg8lOTAD7UOCCXHgs68iUet9mFyfH/9tJ5Q1HoUQ6vqg0Z5M0aOpxb4cZyX/22UKwPkWAmBHweZMfbwI1qOXRVm9uOkGQutRjkRLUeLOf3oMiOeUDmOxQ+eFrLodClOjjP3fvc1VR9eduu63CUP4uQ4ySR+XDYjkiA5zkwIOE9MPyPk6K2kfHiYxEZvVy8QIccFCvthYkYM7nIECD4t3r11l+MyJcMjUWy4f2R/U+2bb0/BzRpvvv0Y3eRokffYI93IHeUwkdrkIrKYVGdykV0c5fAj3RRM+iWmBHL4zYyx6NflJYd35bnCw3u0Tt32ksMWp+IHkqIiFzlSVF4Mj567yBGDd1ZbkWWcW9LI4TEzRpGlljRyQDz2ckROC/3Ejhyheeft5fDDvPghJKoikxwQDHJAE2M5vDNze/3IRb2X7dji+3MHYzmgEsgBUcsKVILkgJDk8N5twRkM70K+5MjywBL/qGJOPjkgDOSAkD0HFIPkgCZv7x+ftAd2ITmAPQf0Q3IAyQH9kBzQxPLXIQ1P9Y/xOJk2v6b5Bc9j9QUokgPYc0A/JAcUSo6Ba3kXWb5acIBlcljtg+AOhnfBUg4oBnJAoT0HhEFyQFRyGO6GdsnyqLIQ/8Bi23+SA6KSAyqRKTlsM3MUiaqwlyOy+LDPgS8TOULzztvLAWVII4f5tBhIllrSyLElMrHvkGWcW1zkyDIzKuHRcxc5zPGofCwpKvKSw7v4XFntPVqnbnvJYYhT5cPRryuBHHm3oq94h4cHjnKYzAyTi8hiUp3JRXZxlMOJjFNwId3IfeW4KfXNt6fgZo03336Mrxx32C073eRbsTt+1xt8B3c5ZCsvgHdv3eW4RsnYONh5eN/ma0TI0Vt5YTMM/ejt6gUi5Ej6Y93KBJjxeETJcZ7ysWEYHt4EJcfJ8JjEjJt+xMRGdHIcVxVWszg6XYpLjmNaHcl+sHFMqzqReRItx27Zc5pxsLi0VuFgaaLl2JY9sxldfgSbEb3nePKsEzNO+tFqlCuK//f5kH3GtvvxwxhiwAEDlpVre7QZiNfxGC051LoTj1QHhOSQ6stAdPqgIodORxQQ6YaKHCCIihxqG/WxiHRDRY6Tn8zNgIgZww7BWuj0ZRRSHbD8SQ0Tlu6I7MgikdJiQWhZeUWwU65o1isqx1RbEE0zHg+9ZWWbH4WXGFktpJeVGZYYcTPUk+NJsV2qvhZpkmOlSHaymJEmOWpESCItFuTOOc6QbpVJp0ViORZSKJJUi/RyvCqidqia2oknKZeVXUSCpIYWRZJjxeu9CTs9qyTEK3WSY4urKFWFmEWOV1b38kKozGDDCsW/WwERdD+VheEgBzRBDkAO6IfkAJID+iE5gOSAfkgOIDmgH5IDSA7oh+QAkgP6ITmA5IB+SA4gOaAfkgNIDuiH5ACSA/ohOaDJPwwd8CpfbzOGAAAAAElFTkSuQmCC"><link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFeUlEQVR4Xu2dQW7bMBBFnaK7bIIeIhfLuXrFIEfoQoBhSKIqSjPDP8P3loUtcEaPnxTt1G/vH58PgD1+0RZogRyAHNAPyQEkB/RDcgDJAf2QHEByQD8kB5Ac0A/JASQH9ENyAMkB/ZAcQHJAPyQHkBzQD8kBJAf0Q3IAyQH9kBzQ5Pecvfn++lkV/ufvx+pfVq/ZvqA8s8ixtaGXCV2pLMd9IQ54vXjVUKkmh6sQLaqKUkeOIVpsWYZRI0vSyyHiRGszm9qSxHJoarFrSVJFUsqRQotXkq41yeRIp0VqRTKdkKY240miKnIkR6KGniHLKpMgOYqZkShCpJOjqhYrP2SfZXSTo7wZ+hEiKsc8Zixo1iu3rGi2KQDBXapWckxrhuYSIyQHZqgtMSpyYMb2LHU4KnKAICpyyD7rD0GkGypylPmCzH1EzHg8lOTAD7UOCCXHgs68iUet9mFyfH/9tJ5Q1HoUQ6vqg0Z5M0aOpxb4cZyX/22UKwPkWAmBHweZMfbwI1qOXRVm9uOkGQutRjkRLUeLOf3oMiOeUDmOxQ+eFrLodClOjjP3fvc1VR9eduu63CUP4uQ4ySR+XDYjkiA5zkwIOE9MPyPk6K2kfHiYxEZvVy8QIccFCvthYkYM7nIECD4t3r11l+MyJcMjUWy4f2R/U+2bb0/BzRpvvv0Y3eRokffYI93IHeUwkdrkIrKYVGdykV0c5fAj3RRM+iWmBHL4zYyx6NflJYd35bnCw3u0Tt32ksMWp+IHkqIiFzlSVF4Mj567yBGDd1ZbkWWcW9LI4TEzRpGlljRyQDz2ckROC/3Ejhyheeft5fDDvPghJKoikxwQDHJAE2M5vDNze/3IRb2X7dji+3MHYzmgEsgBUcsKVILkgJDk8N5twRkM70K+5MjywBL/qGJOPjkgDOSAkD0HFIPkgCZv7x+ftAd2ITmAPQf0Q3IAyQH9kBzQxPLXIQ1P9Y/xOJk2v6b5Bc9j9QUokgPYc0A/JAcUSo6Ba3kXWb5acIBlcljtg+AOhnfBUg4oBnJAoT0HhEFyQFRyGO6GdsnyqLIQ/8Bi23+SA6KSAyqRKTlsM3MUiaqwlyOy+LDPgS8TOULzztvLAWVII4f5tBhIllrSyLElMrHvkGWcW1zkyDIzKuHRcxc5zPGofCwpKvKSw7v4XFntPVqnbnvJYYhT5cPRryuBHHm3oq94h4cHjnKYzAyTi8hiUp3JRXZxlMOJjFNwId3IfeW4KfXNt6fgZo03336Mrxx32C073eRbsTt+1xt8B3c5ZCsvgHdv3eW4RsnYONh5eN/ma0TI0Vt5YTMM/ejt6gUi5Ej6Y93KBJjxeETJcZ7ysWEYHt4EJcfJ8JjEjJt+xMRGdHIcVxVWszg6XYpLjmNaHcl+sHFMqzqReRItx27Zc5pxsLi0VuFgaaLl2JY9sxldfgSbEb3nePKsEzNO+tFqlCuK//f5kH3GtvvxwxhiwAEDlpVre7QZiNfxGC051LoTj1QHhOSQ6stAdPqgIodORxQQ6YaKHCCIihxqG/WxiHRDRY6Tn8zNgIgZww7BWuj0ZRRSHbD8SQ0Tlu6I7MgikdJiQWhZeUWwU65o1isqx1RbEE0zHg+9ZWWbH4WXGFktpJeVGZYYcTPUk+NJsV2qvhZpkmOlSHaymJEmOWpESCItFuTOOc6QbpVJp0ViORZSKJJUi/RyvCqidqia2oknKZeVXUSCpIYWRZJjxeu9CTs9qyTEK3WSY4urKFWFmEWOV1b38kKozGDDCsW/WwERdD+VheEgBzRBDkAO6IfkAJID+iE5gOSAfkgOIDmgH5IDSA7oh+QAkgP6ITmA5IB+SA4gOaAfkgNIDuiH5ACSA/ohOaDJPwwd8CpfbzOGAAAAAElFTkSuQmCC">
+<title>Court Forecast: NBA player projections</title>
+<meta name="claude:search" content="An NBA player stat projection tool. Pick an upcoming game and a player to see projected points, rebounds, assists and more, with ranges, over/under chances and a factor-by-factor explanation covering matchup, home court, rest, travel and teammates out.">
+<style>
+:root{color-scheme:dark;--bg:#0a0e1f;--card:#141a31;--card2:#1c2341;--ink:#f4f6ff;--mut:#9aa3c7;--line:#2a3257;--acc:#ff8a3d;--up:#3ddc97;--dn:#ff6b7a;--two:#6cc4ff}
+:root[data-theme=light]{color-scheme:light;--bg:#f4f5fa;--card:#fff;--card2:#eaecf5;--ink:#141a31;--mut:#5a6285;--line:#d6d9e8;--acc:#b85300;--up:#0c7a45;--dn:#c02638;--two:#1565b0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) 12px calc(30px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;gap:12px}header img{width:46px;height:46px;border-radius:12px}header div{flex:1}h1{font-size:23px;margin:0;letter-spacing:-.4px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:1.1px;color:var(--acc);margin:0 0 8px}.mut{color:var(--mut);font-size:13px}
+nav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:6px;padding:10px 0;background:var(--bg)}
+button,select,input{font:inherit;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:11px}
+button{padding:8px 13px;cursor:pointer;white-space:nowrap}button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
+select,input{width:100%;padding:11px;font-size:16px;margin-top:6px}input[type=range]{padding:0;border:0;background:none;accent-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;margin-top:12px;min-width:0}
+@media(min-width:820px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;align-items:start}}
+.tab{display:none}.tab.on{display:block}
+.row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.row>div:last-child{text-align:right;font-weight:700;white-space:nowrap}
+[data-go]{cursor:pointer}.up{color:var(--up)}.dn{color:var(--dn)}.big{font-size:42px;font-weight:800;line-height:1.1}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}th{color:var(--acc);font-size:11px}td,th{padding:7px 3px;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+.scroll{overflow-x:auto}svg{display:block;width:100%;height:auto}svg text{fill:var(--mut);font-size:10px}
+.chips button.off{text-decoration:line-through;color:var(--dn);border-color:var(--dn)}
+.hero{margin:-15px -15px 12px;padding:16px;border-radius:15px 15px 0 0;background:linear-gradient(120deg,var(--t1,#1d428a),var(--t2,#c8102e));color:#fff;text-shadow:0 1px 3px #000a}.hero h2{color:#fff;font-size:21px;text-transform:none;margin:0}
+</style></head><body><main>
+<header><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFeUlEQVR4Xu2dQW7bMBBFnaK7bIIeIhfLuXrFIEfoQoBhSKIqSjPDP8P3loUtcEaPnxTt1G/vH58PgD1+0RZogRyAHNAPyQEkB/RDcgDJAf2QHEByQD8kB5Ac0A/JASQH9ENyAMkB/ZAcQHJAPyQHkBzQD8kBJAf0Q3IAyQH9kBzQ5Pecvfn++lkV/ufvx+pfVq/ZvqA8s8ixtaGXCV2pLMd9IQ54vXjVUKkmh6sQLaqKUkeOIVpsWYZRI0vSyyHiRGszm9qSxHJoarFrSVJFUsqRQotXkq41yeRIp0VqRTKdkKY240miKnIkR6KGniHLKpMgOYqZkShCpJOjqhYrP2SfZXSTo7wZ+hEiKsc8Zixo1iu3rGi2KQDBXapWckxrhuYSIyQHZqgtMSpyYMb2LHU4KnKAICpyyD7rD0GkGypylPmCzH1EzHg8lOTAD7UOCCXHgs68iUet9mFyfH/9tJ5Q1HoUQ6vqg0Z5M0aOpxb4cZyX/22UKwPkWAmBHweZMfbwI1qOXRVm9uOkGQutRjkRLUeLOf3oMiOeUDmOxQ+eFrLodClOjjP3fvc1VR9eduu63CUP4uQ4ySR+XDYjkiA5zkwIOE9MPyPk6K2kfHiYxEZvVy8QIccFCvthYkYM7nIECD4t3r11l+MyJcMjUWy4f2R/U+2bb0/BzRpvvv0Y3eRokffYI93IHeUwkdrkIrKYVGdykV0c5fAj3RRM+iWmBHL4zYyx6NflJYd35bnCw3u0Tt32ksMWp+IHkqIiFzlSVF4Mj567yBGDd1ZbkWWcW9LI4TEzRpGlljRyQDz2ckROC/3Ejhyheeft5fDDvPghJKoikxwQDHJAE2M5vDNze/3IRb2X7dji+3MHYzmgEsgBUcsKVILkgJDk8N5twRkM70K+5MjywBL/qGJOPjkgDOSAkD0HFIPkgCZv7x+ftAd2ITmAPQf0Q3IAyQH9kBzQxPLXIQ1P9Y/xOJk2v6b5Bc9j9QUokgPYc0A/JAcUSo6Ba3kXWb5acIBlcljtg+AOhnfBUg4oBnJAoT0HhEFyQFRyGO6GdsnyqLIQ/8Bi23+SA6KSAyqRKTlsM3MUiaqwlyOy+LDPgS8TOULzztvLAWVII4f5tBhIllrSyLElMrHvkGWcW1zkyDIzKuHRcxc5zPGofCwpKvKSw7v4XFntPVqnbnvJYYhT5cPRryuBHHm3oq94h4cHjnKYzAyTi8hiUp3JRXZxlMOJjFNwId3IfeW4KfXNt6fgZo03336Mrxx32C073eRbsTt+1xt8B3c5ZCsvgHdv3eW4RsnYONh5eN/ma0TI0Vt5YTMM/ejt6gUi5Ej6Y93KBJjxeETJcZ7ysWEYHt4EJcfJ8JjEjJt+xMRGdHIcVxVWszg6XYpLjmNaHcl+sHFMqzqReRItx27Zc5pxsLi0VuFgaaLl2JY9sxldfgSbEb3nePKsEzNO+tFqlCuK//f5kH3GtvvxwxhiwAEDlpVre7QZiNfxGC051LoTj1QHhOSQ6stAdPqgIodORxQQ6YaKHCCIihxqG/WxiHRDRY6Tn8zNgIgZww7BWuj0ZRRSHbD8SQ0Tlu6I7MgikdJiQWhZeUWwU65o1isqx1RbEE0zHg+9ZWWbH4WXGFktpJeVGZYYcTPUk+NJsV2qvhZpkmOlSHaymJEmOWpESCItFuTOOc6QbpVJp0ViORZSKJJUi/RyvCqidqia2oknKZeVXUSCpIYWRZJjxeu9CTs9qyTEK3WSY4urKFWFmEWOV1b38kKozGDDCsW/WwERdD+VheEgBzRBDkAO6IfkAJID+iE5gOSAfkgOIDmgH5IDSA7oh+QAkgP6ITmA5IB+SA4gOaAfkgNIDuiH5ACSA/ohOaDJPwwd8CpfbzOGAAAAAElFTkSuQmCC" alt=""><div><h1>Court Forecast</h1><div class="mut" id="asof"></div></div><button id="theme" aria-label="Switch light or dark mode">◐</button></header>
+<nav id="nav"></nav>
+<section class="tab" id="t-picks"><div class="card"><h2>Today's picks</h2><div id="picks"></div></div></section>
+<section class="tab" id="t-players"><div class="grid"><div>
+ <div class="card"><h2>Find a player</h2><input id="q" type="search" placeholder="Search name or team"><select id="pl" aria-label="Player"></select><div class="chips" id="stats"></div></div>
+ <div class="card" id="detail"></div>
+ <div class="card"><h2>Projected minutes</h2><div class="mut" id="minlab"></div><input id="mins" type="range" min="1" max="44" aria-label="Minutes"><button id="reset">Use model minutes</button></div></div><div>
+ <div class="card"><h2>Chance of going over</h2><div id="curve"></div><input id="slide" type="range" aria-label="Stat line"><input id="num" type="number" inputmode="decimal" step="0.5" aria-label="Type a stat line"><div id="prob"></div></div>
+ <div class="card"><h2>Against this opponent</h2><div id="vs"></div></div>
+ <div class="card"><h2>Recent games</h2><div id="log"></div></div></div></div></section>
+<section class="tab" id="t-compare"><div class="card"><h2>Compare two players</h2><select id="c1" aria-label="First player"></select><select id="c2" aria-label="Second player"></select><select id="cs" aria-label="Stat"></select></div><div class="card" id="cmpout"></div></section>
+<section class="tab" id="t-games"><div class="card"><h2>Matchup</h2><select id="game" aria-label="Game"></select></div><div class="grid"><div>
+ <div class="card"><h2>Model score</h2><div id="gscore"></div></div><div class="card"><h2>Top 5 player picks</h2><div id="gpicks"></div></div><div class="card"><h2>Who's out</h2><p class="mut">Tap a name to mark him out or back in. ? means questionable.</p><div id="outs"></div></div></div><div>
+ <div class="card"><h2>Projections</h2><div class="scroll" id="board"></div></div><div class="card"><h2>Defense matchup</h2><div id="gdef"></div></div></div></div></section>
+<section class="tab" id="t-defense"><div class="card"><h2>Defensive rankings</h2><select id="dstat" aria-label="Category"></select><p class="mut">Allowed per game over the last 10 games. Rank 1 allows the least.</p><div id="dtable"></div></div></section>
+<section class="tab" id="t-record"><div class="card"><h2>How often the calls hit</h2><div id="rec"></div></div><div class="card"><h2>Average miss</h2><div id="acc"></div></div></section>
+</main>
+<script>const DATA=__DATA__;</script>
+<script>const S=DATA.stats, VD={pts:115,reb:44,ast:26,fg3m:13,stl:8,blk:5,tov:14,fgm:42,fga:89,ftm:18};
+const byId=new Map(DATA.players.map(p=>[p.id,p]));
+const day=s=>Date.parse(s+'T00:00:00Z')/864e5;
+function km(a,b){const r=Math.PI/180,A=DATA.arena[a],B=DATA.arena[b];const h=Math.sin((B[0]-A[0])*r/2)**2+Math.cos(A[0]*r)*Math.cos(B[0]*r)*Math.sin((B[1]-A[1])*r/2)**2;return 12742*Math.asin(Math.sqrt(h))}
+function schedule(team,g){ // rest and travel going into game g
+  const T=DATA.teams[team],gd=day(g.d);
+  const past=T.dates.map(d=>({d:day(d),loc:null}));
+  if(past.length)past[past.length-1].loc=T.loc;
+  for(const x of DATA.games) if((x.h===team||x.a===team)&&day(x.d)<gd) past.push({d:day(x.d),loc:x.h});
+  const last=past[past.length-1];
+  const rest=Math.min(10,last?gd-last.d-1:3), g7=past.filter(x=>gd-x.d<=6).length;
+  const prev=(rest<=4&&last&&last.loc)?last.loc:team;
+  return {rest,g7,prev,km:km(prev,g.h),tzE:Math.max(0,DATA.arena[g.h][2]-DATA.arena[prev][2])};
+}
+const roster=t=>DATA.players.filter(p=>p.team===t);
+function context(p,g,out){
+  const t=p.team,isH=g.h===t,o=isH?g.a:g.h,tm=DATA.teams[t],om=DATA.teams[o],sc=schedule(t,g);
+  const missing=roster(t).filter(q=>q.id!==p.id&&out.has(q.id)&&q.rec10&&q.min>=12);
+  const vmin=missing.reduce((a,q)=>a+q.min,0);
+  const vpos=missing.filter(q=>q.pos===p.pos).reduce((a,q)=>a+q.min,0);
+  const vac=S.map((s,i)=>missing.reduce((a,q)=>a+q.min*q.rate[i],0)/VD[s]);
+  const pace=((tm.pace||DATA.lgpace)+(om.pace||DATA.lgpace))/2;
+  const margin=tm.net-om.net+(g.n?0:isH?2.5:-2.5);
+  const x={last_d:p.lastd,szn_d:p.sznd,starter:p.starter,home:g.n?0:isH?.5:-.5,b2b:+(sc.rest===0),long:+(sc.rest>=3),g7:sc.g7-2.5,
+    trav:sc.km/1000,tzE:sc.tzE,alt:isH?0:(DATA.alt[g.h]||0),pace:Math.log(pace/DATA.lgpace),margin:margin/10,
+    blow:Math.abs(margin)/10*(p.min-24)/10,back:+(p.miss>=3),vmin:vmin/48,vmin_bench:vmin/48*Math.max(0,28-p.min)/10,vpos:vpos/48,base_min:p.min};
+  S.forEach((s,i)=>{x['def_'+s]=om.dfn[p.pos][i];x['vac_'+s]=vac[i];x['form_'+s]=p.form[i];x['h2h_'+s]=p.h2h[o]?p.h2h[o][i]:0;x['cur_'+s]=p.cur[i]});
+  return {x,o,isH,sc,missing,vmin,pace,margin};
+}
+const GROUP=f=>f.startsWith('vac_')||f==='vmin'||f==='vmin_bench'||f==='vpos'?'team':f.startsWith('def_')?'def':f.startsWith('form_')?'form':f.startsWith('h2h_')?'h2h':f.startsWith('cur_')?'cur':['b2b','long','g7'].includes(f)?'rest':['trav','tzE','alt'].includes(f)?'travel':['margin','blow'].includes(f)?'script':['last_d','szn_d','starter','base_min'].includes(f)?'role':f;
+function predict(p,g,out,minOverride){
+  const c=context(p,g,out),x=c.x,M=DATA.minm;
+  let raw=p.min+M.i; M.f.forEach((f,k)=>raw+=M.c[k]*x[f]);
+  const modelMin=Math.min(42,Math.max(1,raw)), min=minOverride??modelMin;
+  const mf={}; M.f.forEach((f,k)=>{const gr=GROUP(f);mf[gr]=(mf[gr]||0)+M.c[k]*(x[f]-DATA.means[f])});
+  const res={min,modelMin,minFactors:mf,c,stat:{}};
+  S.forEach((s,i)=>{const R=DATA.rm[s],start=Math.max(p.rate[i]*min,.02);let typ=R.i,tot=R.i;const fl={};
+    R.f.forEach((f,k)=>{const gr=GROUP(f);typ+=R.c[k]*DATA.means[f];tot+=R.c[k]*x[f];fl[gr]=(fl[gr]||0)+R.c[k]*(x[f]-DATA.means[f])});
+    const steps=[];let v=start*Math.exp(typ);const calib=v-start;
+    for(const gr in fl){const n=v*Math.exp(fl[gr]);steps.push([gr,n-v]);v=n}
+    res.stat[s]={mu:start*Math.exp(tot),start,calib,steps};
+  });
+  const q=s=>res.stat[s].mu; res.stat.pra={mu:q('pts')+q('reb')+q('ast')};
+  return res;
+}
+function pmf(mu,[a,b]){ // negative binomial (Poisson if not over-dispersed)
+  const v=Math.max(a*mu+b*mu*mu,mu*1.0001),p=mu/v,r=mu*p/(1-p),out=[];let q=Math.pow(p,r),sum=0,k=0;
+  while(sum<.9999&&k<250){out.push(q);sum+=q;q*=(k+r)/(k+1)*(1-p);k++}
+  return out;
+}
+const quant=(d,z)=>{let s=0;for(let k=0;k<d.length;k++){s+=d[k];if(s>=z)return k}return d.length-1};
+</script>
+<script>
+const $=i=>document.getElementById(i),f1=v=>v.toFixed(1),pct=v=>Math.round(v*100)+'%',odds=a=>(a>0?'+':'')+a,cls=u=>u?'up':'dn',imp=a=>a<0?-a/(100-a):100/(a+100);
+const LAB={pts:'Points',reb:'Rebounds',ast:'Assists',pra:'Pts+Reb+Ast',fg3m:'3-pointers',stl:'Steals',blk:'Blocks',tov:'Turnovers',fgm:'FG made',fga:'FG tried',ftm:'FT made'};
+const TC={ATL:['#c8102e','#7a0a1c'],BKN:['#222222','#555555'],BOS:['#007a33','#0b4f2a'],CHA:['#1d1160','#00788c'],CHI:['#ce1141','#2b0008'],CLE:['#860038','#041e42'],DAL:['#00538c','#002b5e'],DEN:['#0e2240','#8b2131'],DET:['#1d42ba','#c8102e'],GS:['#1d428a','#9a7400'],HOU:['#ce1141','#43000f'],IND:['#002d62','#9a7400'],LAC:['#c8102e','#1d428a'],LAL:['#552583','#9a6a00'],MEM:['#12173f','#5d76a9'],MIA:['#98002e','#3a0011'],MIL:['#00471b','#12351f'],MIN:['#0c2340','#236192'],NO:['#0c2340','#85714d'],NY:['#006bb6','#a84a0c'],OKC:['#007ac1','#a6300f'],ORL:['#0077c0','#111111'],PHI:['#006bb6','#ed174c'],PHX:['#1d1160','#b34a12'],POR:['#c8102e','#111111'],SA:['#111111','#6b7075'],SAC:['#5a2d81','#3b4449'],TOR:['#ce1141','#222222'],UTAH:['#002b5c','#3e2680'],WSH:['#002b5c','#c8102e']};
+const date=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});
+let manual={};try{manual=JSON.parse(localStorage.getItem('cf-outs-'+DATA.built))||{}}catch(e){}
+const isOut=p=>p.id in manual?manual[p.id]:p.miss3,outSet=()=>new Set(DATA.players.filter(isOut).map(p=>p.id));
+const squad=t=>roster(t).filter(p=>p.min>=8).sort((a,b)=>b.min-a.min);
+const nextGame=p=>DATA.games.find(g=>g.d>=today&&(g.h===p.team||g.a===p.team))||DATA.games.find(g=>g.h===p.team||g.a===p.team);
+const oppOf=(p,g)=>g.h===p.team?g.a:g.h,val=(r,s)=>s==='pra'?r.stat.pra.mu:r.stat[s].mu;
+const combo=(a,s)=>s==='pra'?a[0]+a[1]+a[2]:a[S.indexOf(s)];
+const STATS=['pts','reb','ast','pra','fg3m','stl','blk','tov','fgm','fga','ftm'];
+const ALL=DATA.players.filter(p=>p.min>=8&&nextGame(p)).sort((a,b)=>(nextGame(a).d).localeCompare(nextGame(b).d)||b.rate[0]*b.min-a.rate[0]*a.min);
+const label=p=>`${p.name} (${p.team})${isOut(p)?' out':p.inj?' ?':''}`;
+function chance(mu,s,L){let o=0,u=0;pmf(mu,DATA.disp[s]).forEach((q,k)=>{if(k>L)o+=q;else if(k<L)u+=q});return[o,u]}
+
+function rank(only){const out=outSet(),all=[];
+  for(const l of DATA.lines){const gi=DATA.games.findIndex(x=>x.h===l.h&&x.a===l.a&&x.d===l.d),p=byId.get(l.id);
+    if(gi<0||(only!=null&&gi!==only)||!p||out.has(p.id)||p.inj||p.n<20||Date.now()>Date.parse(l.start))continue;
+    const mu=predict(p,DATA.games[gi],out).stat[l.s].mu,[o,u]=chance(mu,l.s,l.line),mo=o/(o+u),fo=imp(l.over)/(imp(l.over)+imp(l.under)),isO=mo>fo,pr=isO?mo:1-mo,price=isO?l.over:l.under;
+    all.push({l,p,mu,isO,pr,price,edge:Math.abs(mo-fo),good:pr>imp(price)})}
+  const seen=new Set();return all.sort((a,b)=>b.good-a.good||b.edge-a.edge).filter(x=>!seen.has(x.p.id)&&seen.add(x.p.id))}
+const pickRow=(x,n)=>`<div class="row" data-go="${x.p.id}" data-s="${x.l.s}" data-l="${x.l.line}"><div><b>${n+1}. ${x.p.name}</b><div class="mut">${x.isO?'Over':'Under'} ${x.l.line} ${LAB[x.l.s].toLowerCase()} (${odds(x.price)}) · model says ${f1(x.mu)}</div></div><div class="${cls(x.isO)}">${pct(x.pr)}<div class="mut">${x.good?'+'+Math.round(x.edge*100)+' pts edge':'lean only, skip'}</div></div></div>`;
+function picks(){const top=rank();
+  $('picks').innerHTML=top.length?'<div class="grid">'+[true,false].map(side=>`<div><h2 class="${cls(side)}">Top ${side?'overs':'unders'}</h2>`+(top.filter(x=>x.isO===side).slice(0,5).map(pickRow).join('')||'<p class="mut">None available right now.</p>')+'</div>').join('')+`</div><p class="mut">FanDuel lines as of ${DATA.linesAt}; they move, so check the app. These picks have no tested record against sportsbook lines and can easily lose.</p>`:`<p class="mut">${DATA.linesNote}</p>`}
+
+function curve(series,max,L){const W=340,H=170,x=v=>30+v/max*(W-40),y=p=>8+(1-p)*(H-32);let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Chance of going over each line">`;
+  for(const p of[0,.25,.5,.75,1])s+=`<line x1="30" x2="${W-10}" y1="${y(p)}" y2="${y(p)}" stroke="var(--line)"/><text x="2" y="${y(p)+3}">${p*100}%</text>`;
+  for(let k=0;k<=4;k++){const v=max*k/4;s+=`<text x="${x(v)}" y="${H-8}" text-anchor="middle">${Math.round(v*10)/10}</text>`}
+  series.forEach(([mu,st,col])=>{const d=pmf(mu,DATA.disp[st]),ov=v=>d.reduce((t,q,k)=>k>v?t+q:t,0);let path='';for(let k=0;k<=80;k++){const v=max*k/80;path+=(k?'L':'M')+x(v).toFixed(1)+' '+y(ov(v)).toFixed(1)}
+    s+=`<path d="${path}" fill="none" stroke="${col}" stroke-width="2.5"/><circle cx="${x(Math.min(L,max))}" cy="${y(ov(L))}" r="4" fill="${col}"/>`});
+  return s+`<line x1="${x(Math.min(L,max))}" x2="${x(Math.min(L,max))}" y1="8" y2="${H-24}" stroke="var(--mut)" stroke-dasharray="4 3"/></svg>`}
+const topOf=(mu,s)=>Math.ceil(Math.max(4,mu+3*Math.sqrt(DATA.disp[s][0]*mu+DATA.disp[s][1]*mu*mu)));
+const defKey=(s,p)=>({pts:'Points to '+{G:'guards',F:'forwards',C:'centers'}[p.pos],reb:'Rebounds',ast:'Assists',fg3m:'3-pointers'}[s]||'Points');
+const table=(head,rows)=>`<table><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+
+let cur=ALL[0],st='pts',override=null;
+const pred=()=>predict(cur,nextGame(cur),outSet(),override);
+function fillList(){const q=$('q').value.trim().toLowerCase(),m=ALL.filter(p=>!q||(p.name+' '+p.team).toLowerCase().includes(q));
+  $('pl').innerHTML=m.map(p=>`<option value="${p.id}">${label(p)}</option>`).join('')||'<option value="">No match</option>';if(m.length){if(!m.includes(cur))choose(m[0].id);$('pl').value=cur.id}}
+function choose(id,s,line){const p=byId.get(+id);if(!p)return;if(p!==cur)override=null;cur=p;if(s)st=s;
+  const g=nextGame(p),r=pred(),mu=val(r,st),o=oppOf(p,g),fd=DATA.lines.find(l=>l.id===p.id&&l.s===st&&l.d===g.d),L=line??(fd?fd.line:Math.floor(mu)+.5),d=DATA.def[o][defKey(st,p)],tc=TC[p.team]||['#1d428a','#c8102e'];
+  $('stats').innerHTML=STATS.map(k=>`<button data-st="${k}" aria-pressed="${k===st}">${LAB[k]}</button>`).join('');
+  $('detail').style.setProperty('--t1',tc[0]);$('detail').style.setProperty('--t2',tc[1]);
+  $('detail').innerHTML=`<div class="hero"><h2>${p.name}</h2>${p.team} ${g.h===p.team?'vs':'at'} ${o} · ${date(g.d)}${isOut(p)?' · MARKED OUT':p.inj?' · QUESTIONABLE':''}</div>
+   <div class="big">${f1(mu)}</div><div class="mut">Projected ${LAB[st].toLowerCase()}${p.n<20?' · small sample':''}</div>
+   <div class="row"><div>Season average</div><div>${f1(combo(p.avg,st))} in ${f1(p.avgmin)} min</div></div>
+   <div class="row"><div>${o} rank, ${defKey(st,p).toLowerCase()}</div><div>${d[1]} of 30 (${d[0]}/game)</div></div>
+   ${fd?`<div class="row"><div>FanDuel line</div><div>${fd.line} (${odds(fd.over)} / ${odds(fd.under)})</div></div>`:''}`;
+  $('mins').value=Math.round(r.min);$('minlab').textContent=`${f1(r.min)} minutes${override!=null?' (your setting)':''}. Drag to test a different amount.`;$('reset').hidden=override==null;
+  $('slide').min=0;$('slide').step=.5;$('slide').max=Math.max(topOf(mu,st),L);$('slide').value=L;$('num').value=L;drawLine(L);
+  const i=['pts','reb','ast','fg3m','stl','blk','tov','fgm','fga','ftm'],v=(p.vs[o]||[]).slice().reverse();
+  $('vs').innerHTML=v.length?table(['Game vs '+o,LAB[st]],v.map(x=>[x[0],combo(x.slice(1),st)])):`<p class="mut">No games against ${o} in the data.</p>`;
+  $('log').innerHTML=table(['Date','Opp','Min',LAB[st]],p.log.slice().reverse().map(x=>[x[0],x[1],x[2],combo(x.slice(3),st)]))}
+function drawLine(L){const mu=val(pred(),st);$('curve').innerHTML=curve([[mu,st,'var(--acc)']],+$('slide').max,L);const[o,u]=chance(mu,st,L);
+  $('prob').innerHTML=`<p>Over ${L}: <b class="up">${pct(o)}</b> · Under: <b class="dn">${pct(u)}</b></p>`}
+
+function compare(){const a=byId.get(+$('c1').value),b=byId.get(+$('c2').value);if(!a||!b)return;const s=$('cs').value,out=outSet(),
+  m=p=>val(predict(p,nextGame(p),out),s),ma=m(a),mb=m(b),L=Math.floor((ma+mb)/2)+.5,row=(n,f)=>[n,f(a,ma),f(b,mb)];
+  $('cmpout').innerHTML=table(['',`<span style="color:var(--acc)">${a.name}</span>`,`<span style="color:var(--two)">${b.name}</span>`],[row('Projection',(p,x)=>f1(x)),row('Over '+L,(p,x)=>pct(chance(x,s,L)[0])),
+   row('Last 10 average',p=>f1(p.log.reduce((t,x)=>t+combo(x.slice(3),s),0)/p.log.length)),row('Opponent',p=>oppOf(p,nextGame(p))),row('Opp. defense rank',p=>DATA.def[oppOf(p,nextGame(p))][defKey(s,p)][1])])+curve([[ma,s,'var(--acc)'],[mb,s,'var(--two)']],Math.max(topOf(ma,s),topOf(mb,s)),L)}
+
+function matchup(){const gi=+$('game').value,g=DATA.games[gi],out=outSet();
+  $('gscore').innerHTML=`<div class="big">${g.margin>=0?g.h:g.a} by ${Math.abs(g.margin).toFixed(1)}</div><p>Total points: <b>${g.total}</b></p><p class="mut">From team ratings only; it does not know who is out tonight${DATA.scoreErr?`, and this season it has missed the margin by ${DATA.scoreErr[0]} and the total by ${DATA.scoreErr[1]} points on average`:''}. Not a betting recommendation.</p>`;
+  $('gpicks').innerHTML=rank(gi).slice(0,5).map(pickRow).join('')||'<p class="mut">No FanDuel player lines for this game right now.</p>';
+  $('outs').innerHTML=[g.a,g.h].map(t=>`<p class="mut">${DATA.teams[t].name}</p><div class="chips">${squad(t).filter(p=>p.min>=12).map(p=>`<button data-o="${p.id}" class="${isOut(p)?'off':''}">${p.name}${p.inj&&!isOut(p)?' ?':''}</button>`).join('')}</div>`).join('');
+  $('board').innerHTML=[g.a,g.h].map(t=>table([t,'MIN','PTS','REB','AST','3PM'],squad(t).filter(p=>!out.has(p.id)).map(p=>{const r=predict(p,g,out);return[`<a data-go="${p.id}">${p.name}</a>`,r.min.toFixed(0),...['pts','reb','ast','fg3m'].map(s=>f1(r.stat[s].mu))]}))).join('');
+  $('gdef').innerHTML=table(['Allowed (rank)',g.a,g.h],Object.keys(DATA.def[g.a]).map(k=>[k,...[g.a,g.h].map(t=>`${DATA.def[t][k][0]} (${DATA.def[t][k][1]})`)]))}
+function defTable(){const k=$('dstat').value;$('dtable').innerHTML=table(['Team','Per game','Rank'],Object.entries(DATA.def).sort((a,b)=>a[1][k][1]-b[1][k][1]).map(([t,d])=>[t,d[k][0],d[k][1]]))}
+function records(){const f=b=>b[1]?`${pct(b[0]/b[1])} <span class="mut">${b[0]}/${b[1]}</span>`:'–',sum=[0,1,2].map(i=>Object.values(DATA.record).reduce((t,r)=>[t[0]+r[i][0],t[1]+r[i][1]],[0,0]));
+  $('rec').innerHTML='<div class="scroll">'+table(['Stat','Model said 50–60%','60–70%','70%+'],[['All',...sum.map(f)],...Object.entries(DATA.record).map(([s,r])=>[LAB[s],...r.map(f)])])+'</div><p class="mut">This season, players with 20+ expected minutes, against lines set at each player’s own season average, not sportsbook lines. It shows whether the percentages are honest, not whether a bet would have made money.</p>';
+  const b=DATA.bt;$('acc').innerHTML=table(['Stat','Model','Season avg','Last 10'],['pts','reb','ast','pra','fg3m','stl','blk','tov'].map(s=>[LAB[s],...b.res[s].map(v=>v.toFixed(2))]))+'<p class="mut">Lower is better.</p>'}
+
+const TABS={picks:'Picks',players:'Players',compare:'Compare',games:'Matchups',defense:'Defense',record:'Record'};
+function show(t){if(!TABS[t])t='picks';$('nav').innerHTML=Object.entries(TABS).map(([k,v])=>`<button data-tab="${k}" aria-pressed="${k===t}">${v}</button>`).join('');
+  document.querySelectorAll('.tab').forEach(e=>e.classList.toggle('on',e.id==='t-'+t));try{sessionStorage.setItem('tab',t)}catch(e){}}
+function theme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}}
+let saved,tab;try{saved=localStorage.getItem('theme');tab=sessionStorage.getItem('tab')}catch(e){}
+theme(saved||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
+$('theme').onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+$('asof').textContent='Updated '+DATA.built+' ET · box scores through '+DATA.asof+(DATA.injok?'':' · injury feed unavailable, check injuries yourself');
+show(tab||'picks');picks();records();
+$('dstat').innerHTML=Object.keys(DATA.def.BOS).map(k=>`<option>${k}</option>`).join('');$('dstat').onchange=defTable;defTable();
+DATA.games.forEach((g,i)=>{if(g.d>=today)$('game').add(new Option(`${date(g.d)} · ${g.a} at ${g.h} · ${g.t}`,i))});
+if($('game').options.length){$('game').onchange=matchup;matchup()}
+if(ALL.length){fillList();choose(cur.id);
+  $('q').oninput=fillList;$('pl').onchange=()=>choose($('pl').value);
+  $('mins').oninput=()=>{override=+$('mins').value;choose(cur.id)};$('reset').onclick=()=>{override=null;choose(cur.id)};
+  $('slide').oninput=()=>{$('num').value=$('slide').value;drawLine(+$('slide').value)};
+  $('num').oninput=()=>{const v=parseFloat($('num').value);if(!isNaN(v)){$('slide').value=v;drawLine(v)}};
+  $('c1').innerHTML=$('c2').innerHTML=ALL.map(p=>`<option value="${p.id}">${label(p)}</option>`).join('');$('c1').value=ALL[0].id;$('c2').value=ALL[1].id;
+  $('cs').innerHTML=STATS.map(k=>`<option value="${k}">${LAB[k]}</option>`).join('');$('c1').onchange=$('c2').onchange=$('cs').onchange=compare;compare()}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-tab]'),s=e.target.closest('[data-st]'),g=e.target.closest('[data-go]'),o=e.target.closest('[data-o]');
+  if(t)show(t.dataset.tab);if(s)choose(cur.id,s.dataset.st);
+  if(g){$('q').value='';cur=byId.get(+g.dataset.go);override=null;fillList();choose(cur.id,g.dataset.s,g.dataset.l?+g.dataset.l:undefined);show('players');scrollTo(0,0)}
+  if(o){const p=byId.get(+o.dataset.o);manual[p.id]=!isOut(p);try{localStorage.setItem('cf-outs-'+DATA.built,JSON.stringify(manual))}catch(_){}picks();matchup();choose(cur.id);compare()}});
+function freshen(){fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(v=>{if(v&&v!==DATA.built&&new URLSearchParams(location.search).get('v')!==v)location.replace('?v='+encodeURIComponent(v))}).catch(()=>{})}
+freshen();document.addEventListener('visibilitychange',()=>{if(!document.hidden)freshen()});
+</script></body></html>
